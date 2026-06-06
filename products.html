@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Vendosphere</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+
+    <section class="categories">
+
+        <h2>Products</h2>
+
+        <div class="category-container">
+
+            <div class="card">
+                <h3>Laptop</h3>
+                <p>₹50000</p>
+                <button onclick="addToCart('Laptop',50000)">
+                    Add To Cart
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Smartphone</h3>
+                <p>₹25000</p>
+                <button onclick="addToCart('Smartphone',25000)">
+                    Add To Cart
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Headphones</h3>
+                <p>₹2000</p>
+                <button onclick="addToCart('Headphones',2000)">
+                    Add To Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="products.js"></script>
+
+</body>
+
+</html>
